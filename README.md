@@ -41,8 +41,8 @@ Enterprise SaaS platform for subscription, vendor, budget, and contract manageme
 ### ClubIQ Bayern
 Football intelligence platform featuring player scouting, transfer analysis, squad planning, and real-time player synchronization.
 
-### CampusOS
-Full-stack university management system with authentication, attendance, examinations, placements, and role-based access.
+### CampusNexus
+Full-stack campus platform with academics, study groups, clubs, events, marketplace, career placements, real-time chat, JWT authentication, and admin moderation.
 
 ---
 

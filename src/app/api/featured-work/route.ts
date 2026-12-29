@@ -18,11 +18,11 @@ const featureWork = [
         image: "/images/feature-work/feature-img-2.png"
     },
     {
-        title: "CampusOS",
-        subtitle: "University Management Platform",
-        roles: ["MongoDB", "Express.js", "React", "Node.js", "JWT", "Tailwind CSS"],
-        description: "University management platform supporting students, faculty, attendance, examinations, placements, refresh token authentication, Helmet security, rate limiting, and Winston logging.",
-        githubUrl: "https://github.com/Udayteja10/Campus-OS-",
+        title: "CampusNexus",
+        subtitle: "Full-Stack Campus Management Platform",
+        roles: ["Java 21", "Spring Boot", "Next.js", "TypeScript", "MySQL", "WebSocket"],
+        description: "Full-stack campus platform uniting academic resources, study groups, clubs, events, marketplace, lost & found, career placements, real-time chat, JWT authentication, and admin moderation.",
+        githubUrl: "https://github.com/Udayteja10/CampusNexus.git",
         image: "/images/feature-work/feature-img-3.png"
     }
 ]
